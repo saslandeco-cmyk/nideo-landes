@@ -1,0 +1,2 @@
+import {SiteHeader} from "@/components/SiteHeader";
+export default function Account(){return <><SiteHeader/><main className="container section"><div className="form"><h1>Votre espace voyageur</h1><p>Retrouvez vos séjours et vos informations personnelles.</p><div className="notice">L’authentification Supabase est prévue côté serveur. Les écrans de connexion, récupération de mot de passe et historique client doivent être développés avant mise en production.</div></div></main></>}
